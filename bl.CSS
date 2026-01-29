@@ -1,0 +1,456 @@
+/* CONTENEDOR QUE ESCALA */
+.viewport {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+    background: #e6e6e6;
+}
+
+/* TAMAÑO BASE DEL BL */
+.app {
+    width: 1920px;     /* referencia de diseño */
+    height: 1080px;
+    transform-origin: top center;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #e6e6e6;
+}
+
+
+h2 {
+    color: blue;
+}
+
+.app {
+    display: flex;
+    height: 100vh;
+}
+
+.bl-container {
+    width: 40%;
+    background: #fff;
+    padding: 20px;
+    position: relative;
+}
+
+.app .bl-container strong {
+    color: blue;
+}
+
+.bl-container span {
+    color: blue;
+}
+
+.bl-container h2 {
+    margin-top: 0;
+}
+
+.section {
+    border: 1px solid blue;
+    padding: 10px;
+    margin-bottom: -1px;
+    font-size: 12px;
+    width: 80%;
+}
+
+.clickable {
+    cursor: pointer;
+}
+
+.clickable:hover {
+    background: #f0f0f0;
+}
+
+.info-panel {
+    width: 40%;
+    padding: 20px;
+    background: #fafafa;
+}
+
+.info-panel h3 {
+    margin-top: 0;
+    border-bottom: 2px solid #000000;
+}
+
+.bl-header {
+    position: relative;
+    width: 95%;
+    margin-bottom: 15px;
+}
+
+.bl-header h2 {
+    color: blue;
+    text-align: center;
+}
+
+.bl-header h3 {
+    color: rgb(255, 255, 255);
+    text-align: right;
+}
+
+.bl-header h5 {
+    color: black;
+    position: absolute;
+    right: 1px;
+}
+
+.one {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 65px;
+    /* ajusta tamaño */
+}
+
+
+/*//////////////////////////////////////////////////////////////*/
+
+.bl-container-derecho {
+    background: #fff;
+    border-right: 2px solid #000;
+    position: relative;
+    /* referencia */
+    width: 13%;
+
+}
+
+/* BOOKING */
+.bl-container-derecho .booking {
+    position: absolute;
+    top: 109px;
+    /* ⬇️ AQUÍ YA FUNCIONA */
+    right: 20px;
+    width: 180px;
+    padding: 5px;
+}
+
+/* SEA WAYBILL */
+.bl-container-derecho .seawaybill {
+    position: absolute;
+    top: 109px;
+    /* ⬇️ AQUÍ TAMBIÉN */
+    right: 211px;
+    width: 180px;
+    padding: 5px;
+}
+
+.bl-container-derecho .expreference {
+    position: absolute;
+    top: 148px;
+    right: 20px;
+    width: 357px;
+    padding: 12px;
+}
+
+.bl-container-derecho .fmc {
+    position: absolute;
+    top: 201px;
+    right: 20px;
+    width: 341px;
+    padding: 20px;
+}
+
+.bl-container-derecho .finaldestination {
+    position: absolute;
+    top: 431px;
+    right: 20px;
+    width: 347px;
+    padding: 17px;
+}
+
+.bl-container-derecho .typeofmovement {
+    font-size: 8px;
+    position: absolute;
+    top: 480px;
+    right: 20px;
+    width: 351px;
+    padding: 15px;
+}
+
+.bl-container-derecho .reived {
+    position: absolute;
+    top: 270px;
+    right: 20px;
+    width: 351px;
+    padding: 15px;
+}
+
+.section.reived {
+    font-size: 7px;
+    line-height: 1.09;
+    letter-spacing: -0.20px;
+    text-align: justify;
+    text-justify: inter-word;
+}
+
+.section.reived strong {
+    font-weight: normal;
+}
+
+
+
+.bl-container-derecho strong {
+    color: blue;
+}
+
+.containeruno {
+    display: flex;
+    width: 82.80%;
+
+}
+
+.containerunoderecho .section {
+    width: 50%;
+    margin-bottom: -1px;
+}
+
+.containerunoderecho .section:first-child {
+    border-right: none;
+}
+
+
+.containeruno {
+    display: flex;
+    width: 82.80%;
+
+}
+
+.containeruno .section {
+    width: 50%;
+    margin-bottom: -1px;
+}
+
+.containeruno .section:first-child {
+    border-right: none;
+}
+
+
+.containerdos {
+    display: flex;
+    width: 82.80%;
+
+}
+
+.containerdos .section {
+    width: 50%;
+    margin-bottom: -1px;
+}
+
+.containerdos .section:first-child {
+    border-right: none;
+}
+
+.containertres {
+    display: flex;
+    width: 82.80%;
+
+}
+
+.containertres .section {
+    width: 50%;
+    margin-bottom: -1px;
+}
+
+.containertres .section:first-child {
+    border-right: none;
+}
+
+.app .completouno {
+    font-size: 12px;
+    color: blue;
+    position: absolute;
+    top: 529px;
+    right: 882px;
+    width: 986px;
+    padding: 15px;
+    z-index: 9999;
+}
+
+
+
+
+
+
+
+/* CONTENEDOR PRINCIPAL */
+.app .containercompletouno {
+    font-size: 4px;
+    color: blue;
+    position: absolute;
+    top: 560px;
+    right: 867px;
+    width: 1018px;
+    padding: 15px;
+    z-index: 9999;
+    display: flex;
+}
+
+/* SECCIONES */
+.containercompletouno .section {
+    width: 20%;
+    margin-bottom: -1px;
+    text-align: center;
+    position: relative;          /* 🔥 NECESARIO para la línea */
+    border: 1px solid blue;
+}
+
+
+
+/* 🔥 LÍNEA VERTICAL EXTENDIDA HACIA ABAJO */
+.containercompletouno .section::after {
+    content: "";
+    position: absolute;
+    top: 100%;    
+    right: 0;               
+    left: -1PX;                  
+    width: 1px;
+    height: 210px;                
+    background: blue;
+}
+
+.containercompletouno::after {
+    content: "";
+    position: absolute;
+    top: calc(100% - 15px);
+    right: 15px;               
+    width: 1px;
+    height: 210px;
+    background: blue;
+}
+
+/* ESTILOS INDIVIDUALES */
+.app .containercompletouno .cntr,
+.app .containercompletouno .quantity,
+.app .containercompletouno .descrption,
+.app .containercompletouno .gross,
+.app .containercompletouno .measurement {
+    font-size: 10px;
+    color: blue;
+    text-align: center;
+}
+
+
+
+
+
+
+.app .linea-container {
+    position: absolute;
+    top: 630px;
+    /* ⬇️ debajo de containercompletouno */
+    right: 882px;
+
+    width: 996px;
+    font-size: 10px;
+    color: black;
+
+    padding: 6px 10px;
+    border-bottom: 1px dashed #000;
+    /* 🔥 línea negra discontinua */
+    border-left: none;
+    border-right: none;
+    border-top: none;
+
+
+    display: flex;
+    /* 🔥 clave */
+    align-items: center;
+    gap: 40px;
+    /* controla el espacio entre datos */
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: clip;
+
+    z-index: 9999;
+}
+
+/* Opcional: mejora visual de los separadores */
+.linea-container span {
+    display: inline-block;
+}
+
+.app .n-mclass {
+    position: absolute;
+    top: 660px;          
+    right: 1770px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 200px;
+    font-size: 8px;
+    color: black;
+    font-size: 10px;
+    text-align: center;
+    z-index: 9999;
+}
+
+.app .cases-class {
+    position: absolute;
+    top: 660px;          
+    right: 1440px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 200px;
+    font-size: 8px;
+    color: black;
+    font-size: 14px;
+    text-align: center;
+    z-index: 9999;
+}
+
+.app .inf-class {
+    position: absolute;
+    top: 660px;          
+    right: 1285px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 200px;
+    font-size: 8px;
+    color: black;
+    font-size: 12px;
+    z-index: 9999;
+}
+
+.app .gross-weight {
+    position: absolute;
+    top: 660px;          
+    right: 965px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 200px;
+    font-size: 8px;
+    color: black;
+    font-size: 12px;
+    z-index: 9999;
+}
+
+.app .gross-measurement {
+    position: absolute;
+    top: 660px;          
+    right:755px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 200px;
+    font-size: 8px;
+    color: black;
+    font-size: 12px;
+    z-index: 9999;
+}
+
+.app .inf-abajo {
+    position: absolute;
+    top: 850px;          
+    right:1225px;        /* ⬅️ antes 882px → más grande = izquierda */
+    width: 300px;
+    font-size: 14px;
+    color: black;
+    z-index: 9999;
+}
+
+
+
+.logo-info {
+    position: absolute;
+    bottom: 20px;
+    top: 830px;
+    right: 1px;    
+    width: 500px;
+    cursor: pointer;
+    z-index: 10000;
+}
